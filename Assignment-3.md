@@ -13,3 +13,8 @@ Conversation:
 -The game logic (such as remove and move) should work for both decks. 
 
 Confirmation: 
+-Test for 40 cards in Spanish Game
+-Test for 52 cards in English Game
+-Test game to deal Spanish cards (1 - 7, Jack, Knight and King)(Coins, Cups, Swords, and Clubs)
+-Test game to deal English cards (A - 10, J, Q, K)(Clubs, Hearts Diamonds, and Spades)
+-Test Spanish game for One as lowest (which means when there is a 2 of Coins and 1 of Coins, 1 will be removed)
